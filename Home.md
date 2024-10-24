@@ -1,16 +1,14 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
+> Dobrodošli na Language-Fever wiki!
 >
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
+
 > 
 
-# Programsko inženjerstvo ak.god 2023./2024
+# Programsko inženjerstvo ak.god 2024./2025.
 
 # Naziv projekta
 
-##### Grupa: <G07.1>
-##### Tim:
+##### Grupa: <G17.3>
+##### Tim:LanguageFever
 >kao na Readme.md
 ##### Nastavnik: Vlado Sruk
 
