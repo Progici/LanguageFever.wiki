@@ -8,7 +8,7 @@
 # Naziv projekta
 
 ##### Grupa: <G17.3>
-##### Tim:LanguageFever
+##### Tim: 
 >kao na Readme.md
 ##### Nastavnik: Vlado Sruk
 
