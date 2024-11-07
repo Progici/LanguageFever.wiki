@@ -1,9 +1,12 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Lucija Bajza| 24.10.2024 |
-|  0.2 |               Dodan opis baze podataka           |     Josip Pavić      |            |
-|  0.3 |            Dodani aktori i njihovi funkcijski zahtjevi           |    Patrik Vranješ     |            |
-|  0.4 |                    |      |            |
+|  0.2 | Dodan opis baze podataka           |     Josip Pavić      |            |
+|  0.3 | Dodani aktori i njihovi funkcijski zahtjevi           |    Patrik Vranješ     |            |
+|  0.4 | Dodani obrasci uporabe i dijagrami obrazaca uporabe        |    Patrik Vranješ    |            |
+|  0.5 | Dodani sekvencijski dijagrami i ostali zahtjevi   |     Patrik Vranješ   |            |
+|  0.6 | Dodan opis korištene arhitekture   |     |            |
+|  0.7 | Dodan opis projektnog zadatka |     |            |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
