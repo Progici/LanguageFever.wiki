@@ -6,7 +6,7 @@
 |  0.4 | Dodani obrasci uporabe i dijagrami obrazaca uporabe        |    Patrik Vranješ    |            |
 |  0.5 | Dodani sekvencijski dijagrami i ostali zahtjevi   |     Patrik Vranješ   |            |
 |  0.6 | Dodan opis korištene arhitekture   |     |            |
-|  0.7 | Dodan opis projektnog zadatka |     |            |
+|  0.7 | Dodan opis projektnog zadatka |   Lucija Bajza  |     08.11.2024       |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
