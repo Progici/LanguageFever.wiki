@@ -5,7 +5,7 @@
 
 # Programsko inženjerstvo ak.god 2024./2025.
 
-# Naziv projekta
+# Aplikacija za povezivanje učenika s učiteljima stranih jezika
 
 ##### Grupa: <G17.3>
 ##### Tim: LanguageFever
