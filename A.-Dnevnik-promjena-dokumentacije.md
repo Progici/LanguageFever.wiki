@@ -2,10 +2,10 @@
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Lucija Bajza| 24.10.2024 |
 |  0.2 | Dodan opis baze podataka           |     Josip Pavić      | 04.11.2024 |
-|  0.3 | Dodani aktori i njihovi funkcijski zahtjevi           |    Patrik Vranješ     |            |
-|  0.4 | Dodani obrasci uporabe i dijagrami obrazaca uporabe        |    Patrik Vranješ    |            |
-|  0.5 | Dodani sekvencijski dijagrami i ostali zahtjevi   |     Patrik Vranješ   |            |
-|  0.6 | Dodan opis korištene arhitekture   |   Patrik Vranješ  |            |
+|  0.3 | Dodani aktori i njihovi funkcijski zahtjevi           |    Patrik Vranješ     |    02.11.2024        |
+|  0.4 | Dodani obrasci uporabe i dijagrami obrazaca uporabe        |    Patrik Vranješ    |    02.11.2024        |
+|  0.5 | Dodani sekvencijski dijagrami i ostali zahtjevi   |     Patrik Vranješ   |    03.11.2024        |
+|  0.6 | Dodan opis korištene arhitekture   |   Patrik Vranješ  |     10.11.2024       |
 |  0.7 | Dodan opis projektnog zadatka |   Lucija Bajza  |     08.11.2024       |
 |  0.8 | Dodani dijagrami razreda |   Patrik Vranješ  |     14.11.2024       |
 
