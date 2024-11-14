@@ -7,7 +7,7 @@
 |  0.5 | Dodani sekvencijski dijagrami i ostali zahtjevi   |     Patrik Vranješ   |            |
 |  0.6 | Dodan opis korištene arhitekture   |   Patrik Vranješ  |            |
 |  0.7 | Dodan opis projektnog zadatka |   Lucija Bajza  |     08.11.2024       |
-|  0.9 | Dodani dijagrami razreda |   Patrik Vranješ  |     14.11.2024       |
+|  0.8 | Dodani dijagrami razreda |   Patrik Vranješ  |     14.11.2024       |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
