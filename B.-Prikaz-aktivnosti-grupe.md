@@ -96,45 +96,56 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-| Column 1 | Lucija Bajza | Mislav Kukina | Josip Pavić | Matej Marić | Dario Sučevac | Tomislav Kragujević | Patrik Vranješ |
+|Aktivnost| Lucija Bajza | Mislav Kukina | Josip Pavić | Matej Marić | Dario Sučevac | Tomislav Kragujević | Patrik Vranješ |
 |----------|----------|----------|----------|----------|----------|----------|----------|
-| Upravljanje projektom    |     3     |          |          |          |          |          |          |
 | Grupni rad (front i back)  |     4    |      4    |    4      |       4   |     4     |     4     |         |
 | Dnevnik sastajanja   |    /      |          |          |          |          |          |          |
-| Opis projektnog zadatka   |     1     |          |          |          |          |          |          |
-| Funkcionalni zahtjevi   |          |          |          |          |          |          |     2     |
-| Opis pojedinih obrazaca   |          |          |          |          |          |          |     7     |
-| Dijagram obrazaca   |          |          |          |          |          |          |      2    |
-| Sekvencijski dijagrami    |          |          |          |          |          |          |      3    |
-| Opis ostalih zahtjeva    |          |          |          |          |          |          |    1      |
-| Arhitektura i dizajn sustava    |          |          |          |          |          |          |    2      |
-| Izrada baze podataka    |          |          |     10     |          |          |          |          |
-| Opis baze podataka    |          |          |   3     |          |          |          |          |
-| Spajanje s bazom podataka    |          |         |     4    |          |          |          |          |
-| Dijagram razreda    |          |          |          |          |          |          |     3     |
-| Dijagram stanja    |          |          |          |          |          |          |          |
-| Dijagram aktivnosti    |          |          |          |          |          |          |          |
-| Dijagram komponenti    |          |          |          |          |          |          |          |
-| Korištene tehnologije i alati   |          |          |          |          |          |          |          |
-| Ispitivanje programskog rješenja   |          |          |          |          |          |      2    |          |
-| Dijagram razmještaja   |          |          |          |          |          |          |          |
-| Puštanje u pogon   |          |          |  20       |          |          |          |          |
-| Zaključak i budući rad   |          |          |          |          |          |          |          |
-| Popis literature   |          |          |          |          |          |          |          |
-| Izrada headera  |       2   |          |          |      3    |          |          |          |
-| Izrada početne stranice|         |    3       |          |        |          |          |          |
-| Izrada komponente za profesore|         |         |          |     7     |          |          |          |
-| Spajanje frontend i backend|     1   |         |          |    6    |          |    1      |          |
-| Izrada komponente za uređivanje profila|     6  |         |          |          |          |          |          |
-| Uređivanje logina|     2  |         |          |          |          |          |          |
-| Izrada komponente za FAQs|        |      3    |          |          |          |          |          |
-| Responzivnost |      1  |      6    |          |          |          |          |          |
-| backend-izrada kontrolera |        |          |          |          |   3       |        2  |          |
-| backend-izrada modela|        |          |          |          |    5      |      4    |          |
-| backend-izrada servisa|        |          |          |          |    3      |          |          |
-| backend-izrada repozitorija|        |          |          |          |    2      |          |          |
-| backend-izrada sigurnosne konfiguracije|        |          |          |          |     8    |      3    |          |
-
+| 1. Upravljanje projektom    |     3     |          |          |          |          |          |          |
+| 1.1. Opis projektnog zadatka   |     1     |          |          |          |          |          |          |
+| 1.2. Funkcionalni zahtjevi   |          |          |          |          |          |          |     2     |
+| 1.2.1. Opis ostalih zahtjeva    |          |          |          |          |          |          |    1      |
+| 1.3. Specifikacija zahtjeva sustava |         |          |          |          |          |          |          |
+| 1.3.1. Opis pojedinih obrazaca   |          |          |          |          |          |          |     7     |
+| 1.3.2. Dijagram obrazaca uporabe |          |          |          |          |          |          |      2    |
+| 1.3.3. Sekvencijski dijagrami    |          |          |          |          |          |          |      3    |
+| 1.4. Arhitektura i dizajn sustava    |          |          |          |          |          |          |    2      |
+| 1.4.1. Dijagram razreda    |          |          |          |          |          |          |     3     |
+| 1.4.2. Dijagram stanja    |          |          |          |          |          |          |          |
+| 1.4.3. Dijagram aktivnosti    |          |          |          |          |          |          |          |
+| 1.5. Arhitektura komponenata|          |          |          |          |          |          |          |
+| 1.5.1. Dijagram komponenti|          |          |          |          |          |          |          |
+| 1.5.2.  Dijagram razmještaja  |          |          |          |          |          |          |          |
+| 1.6. Ispitivanje|          |          |          |          |          |          |          |
+| 1.6.1. Ispitivanje komponenti|          |          |          |          |          |          |          |
+| 1.6.2. Ispitivanje sustava|          |          |          |          |          |          |          |
+| 1.7. Opis tehnologije|          |          |          |          |          |          |          |
+| 1.8. Puštanje u pogon   |          |          |  20       |          |          |          |          |
+| 1.8.1. Upute za puštanje u pogon|          |          |          |          |          |          |          |
+| 1.9. Zaključak i budući rad|          |          |          |          |          |          |          |
+| 1.10. Popis literature   |          |          |          |          |          |          |          |
+| 2. Izrada baze podataka    |          |          |     10     |          |          |          |          |
+| 2.1. Opis baze podataka    |          |          |   3     |          |          |          |          |
+| 2.2. Spajanje s bazom podataka    |          |         |     4    |          |          |          |          |
+| 3. Izrada headera  |       2   |          |          |      3    |          |          |          |
+| 3.1. Izrada početne stranice|         |    3       |          |        |          |          |          |
+| 3.2. Izrada komponente za profesore|         |         |          |     7     |          |          |          |
+| 3.2.1. Prikaz profila za profesora|         |         |          |     7     |          |          |          |
+| 3.3. Spajanje frontend i backend|     1   |         |          |    6    |          |    1      |          |
+| 3.4. Izrada komponente za uređivanje profila|     6  |         |          |          |          |          |          |
+| 3.5. Uređivanje logina|     2  |         |          |          |          |          |          |
+| 3.6. Izrada komponente za FAQs|        |      3    |          |          |          |          |          |
+| 3.7. Responzivnost |      1  |      6    |          |          |          |          |          |
+| 3.8. Implementacija kalendara|        |          |          |          |          |          |          |
+| 3.8.1. Dodavanje i brisanje lekcija|        |          |          |          |          |          |          |
+| 3.8.2. Rezervacija lekcija|        |          |          |          |          |          |          |
+| 3.9. Filtriranje|        |          |          |          |          |          |          |
+| 3.10. Admin funkcionalnost|        |          |          |          |          |          |          |
+| 4. backend-izrada kontrolera |        |          |          |          |   3       |        2  |          |
+| 4.1. backend-izrada modela|        |          |          |          |    5      |      4    |          |
+| 4.2. backend-izrada servisa|        |          |          |          |    3      |          |          |
+| 4.3. backend-izrada repozitorija|        |          |          |          |    2      |          |          |
+| 4.4. backend-izrada sigurnosne konfiguracije|        |          |          |          |     8    |      3    |          |
+| 5. Implementacija Chat-a|        |          |          |          |          |          |          |
 
 # Dijagram pregleda promjena 
 
