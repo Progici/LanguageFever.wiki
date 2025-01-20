@@ -100,7 +100,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |----------|----------|----------|----------|----------|----------|----------|----------|
 | Grupni rad (front i back)  |     4    |      4    |    4      |       4   |     4     |     4     |         |
 | Dnevnik sastajanja   |    /      |          |          |          |          |          |          |
-| 1. Upravljanje projektom    |     3     |          |          |          |          |          |          |
+| 1. Upravljanje projektom    |     5     |          |          |          |     5     |          |          |
 | 1.1. Opis projektnog zadatka   |     1     |          |          |          |          |          |          |
 | 1.2. Funkcionalni zahtjevi   |          |          |          |          |          |          |     2     |
 | 1.2.1. Opis ostalih zahtjeva    |          |          |          |          |          |          |    1      |
@@ -118,7 +118,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 1.6. Ispitivanje|          |          |          |          |          |          |          |
 | 1.6.1. Ispitivanje komponenti|          |          |          |          |          |          |          |
 | 1.6.2. Ispitivanje sustava|          |          |          |          |          |          |          |
-| 1.7. Opis tehnologije|          |          |          |          |          |          |          |
+| 1.7. Opis tehnologije|         0.5 |          |          |          |          |          |          |
 | 1.8. Puštanje u pogon   |          |          |  20       |          |          |          |          |
 | 1.8.1. Upute za puštanje u pogon|          |          |          |          |          |          |          |
 | 1.9. Zaključak i budući rad|          |          |          |          |          |          |          |
@@ -129,23 +129,23 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 3. Izrada headera  |       2   |          |          |      3    |          |          |          |
 | 3.1. Izrada početne stranice|         |    3       |          |        |          |          |          |
 | 3.2. Izrada komponente za profesore|         |         |          |     7     |          |          |          |
-| 3.2.1. Prikaz profila za profesora|         |         |          |     7     |          |          |          |
-| 3.3. Spajanje frontend i backend|     1   |         |          |    6    |          |    1      |          |
-| 3.4. Izrada komponente za uređivanje profila|     6  |         |          |          |          |          |          |
-| 3.5. Uređivanje logina|     2  |         |          |          |          |          |          |
+| 3.2.1. Prikaz profila za profesora|      6   |         |          |         |   8       |          |          |
+| 3.3. Spajanje frontend i backend|     5   |         |          |    6    |      7    |    1      |          |
+| 3.4. Komponenta za uređivanje profila|     6  |         |          |      2    |    4      |          |          |
+| 3.5. Uređivanje logina|     2  |         |          |          |          |      0.5    |          |
 | 3.6. Izrada komponente za FAQs|        |      3    |          |          |          |          |          |
 | 3.7. Responzivnost |      1  |      6    |          |          |          |          |          |
-| 3.8. Implementacija kalendara|        |          |          |          |          |          |          |
-| 3.8.1. Dodavanje i brisanje lekcija|        |          |          |          |          |          |          |
-| 3.8.2. Rezervacija lekcija|        |          |          |          |          |          |          |
+| 3.8. Implementacija kalendara|     6   |          |          |          |          |          |          |
+| 3.8.1. Dodavanje i brisanje lekcija|   2     |          |          |          |     4     |          |          |
+| 3.8.2. Rezervacija lekcija|        |    1      |          |          |          |    1      |          |
 | 3.9. Filtriranje|        |          |          |          |          |          |          |
-| 3.10. Admin funkcionalnost|        |          |          |          |          |          |          |
+| 3.10. Admin funkcionalnost|   1     |          |          |          |    3      |          |          |
 | 4. backend-izrada kontrolera |        |          |          |          |   3       |        2  |          |
 | 4.1. backend-izrada modela|        |          |          |          |    5      |      4    |          |
 | 4.2. backend-izrada servisa|        |          |          |          |    3      |          |          |
 | 4.3. backend-izrada repozitorija|        |          |          |          |    2      |          |          |
 | 4.4. backend-izrada sigurnosne konfiguracije|        |          |          |          |     8    |      3    |          |
-| 5. Implementacija Chat-a|        |          |          |          |          |          |          |
+| 5. Implementacija Chat-a|    0.5    |          |          |          |     2     |          |          |
 
 # Dijagram pregleda promjena 
 
