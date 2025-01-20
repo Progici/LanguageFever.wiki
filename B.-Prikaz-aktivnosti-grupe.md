@@ -130,21 +130,21 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 3.1. Izrada početne stranice|         |    3       |          |        |          |          |          |
 | 3.2. Izrada komponente za profesore|         |         |          |     7     |          |          |          |
 | 3.2.1. Prikaz profila za profesora|      6   |         |          |         |   8       |          |          |
-| 3.3. Spajanje frontend i backend|     5   |         |          |    6    |      7    |    1      |          |
-| 3.4. Komponenta za uređivanje profila|     6  |         |          |      2    |    4      |          |          |
-| 3.5. Uređivanje logina|     2  |         |          |          |          |      0.5    |          |
+| 3.3. Spajanje frontend i backend|     5   |         |          |    6    |      20    |    1      |          |
+| 3.4. Komponenta za uređivanje profila|     6  |         |          |      2    |    5      |          |          |
+| 3.5. Uređivanje logina|     2  |         |          |          |          |      1    |          |
 | 3.6. Izrada komponente za FAQs|        |      3    |          |          |          |          |          |
 | 3.7. Responzivnost |      1  |      6    |          |          |          |          |          |
 | 3.8. Implementacija kalendara|     6   |          |          |          |          |          |          |
 | 3.8.1. Dodavanje i brisanje lekcija|   2     |          |          |          |     4     |          |          |
 | 3.8.2. Rezervacija lekcija|        |    1      |          |          |          |    1      |          |
 | 3.9. Filtriranje|        |          |          |          |          |          |          |
-| 3.10. Admin funkcionalnost|   1     |          |          |          |    3      |          |          |
-| 4. backend-izrada kontrolera |        |          |          |          |   3       |        2  |          |
-| 4.1. backend-izrada modela|        |          |          |          |    5      |      4    |          |
-| 4.2. backend-izrada servisa|        |          |          |          |    3      |          |          |
+| 3.10. Admin funkcionalnost|   1     |          |          |          |    5      |          |          |
+| 4. backend-izrada kontrolera |        |          |          |          |   8       |        2  |          |
+| 4.1. backend-izrada modela|        |          |          |          |    4      |      4    |          |
+| 4.2. backend-izrada servisa|        |          |          |          |    10      |          |          |
 | 4.3. backend-izrada repozitorija|        |          |          |          |    2      |          |          |
-| 4.4. backend-izrada sigurnosne konfiguracije|        |          |          |          |     8    |      3    |          |
+| 4.4. backend-izrada sigurnosne konfiguracije|        |          |          |    10      |     8    |      3    |          |
 | 5. Implementacija Chat-a|    0.5    |          |          |          |     2     |          |          |
 
 # Dijagram pregleda promjena 
