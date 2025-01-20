@@ -48,6 +48,47 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 > * prezentacija aplikacije
 > * predaja 
 
+8. sastanak
+* Datum: 11. prosinca 2024.
+* Prisustvovali: L. Bajza, T. Kragujević, M. Kukina, M. Marić, J. Pavić, D. Sučevac, P. Vranješ 
+* Teme sastanka:
+> * daljnji dogovori oko razvoja aplikacije
+
+9. sastanak
+* Datum: 6. siječnja 2025.
+* Prisustvovali: L. Bajza, T. Kragujević, M. Kukina, M. Marić, J. Pavić, D. Sučevac, P. Vranješ 
+* Teme sastanka:
+> * testiranje dosadašnjeg rada
+> * dogovori za dalje
+
+10. sastanak
+* Datum: 13. siječnja 2025.
+* Prisustvovali: L. Bajza, T. Kragujević, M. Kukina, M. Marić, J. Pavić, D. Sučevac, P. Vranješ 
+* Teme sastanka:
+> * završavanje implementiranja svih zahtjeva
+> * dogovor za ispitne slučajeve
+
+11. sastanak
+* Datum: 15. siječnja 2025.
+* Prisustvovali: L. Bajza, T. Kragujević, M. Kukina, M. Marić, J. Pavić, D. Sučevac, P. Vranješ 
+* Teme sastanka:
+> * završno dorađivanje
+> * ispitivanje programskog rješenja
+> * puštanje u deploy
+
+12. sastanak
+* Datum: 17. siječnja 2025.
+* Prisustvovali: L. Bajza, T. Kragujević, M. Kukina, M. Marić, J. Pavić, D. Sučevac, P. Vranješ 
+* Teme sastanka:
+> * demonstracija alfa-verzije
+
+12. sastanak
+* Datum: 21. siječnja 2025.
+* Prisustvovali: L. Bajza, T. Kragujević, M. Kukina, M. Marić, J. Pavić, D. Sučevac, P. Vranješ 
+* Teme sastanka:
+> * manje dorade
+
+
 # Tablica aktivnosti
 
 _**Kontinuirano osvježavanje**_
