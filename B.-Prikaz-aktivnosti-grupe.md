@@ -106,19 +106,19 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 1.2.1. Opis ostalih zahtjeva    |          |          |          |          |          |          |    1      |
 | 1.3. Specifikacija zahtjeva sustava |         |          |          |          |          |          |          |
 | 1.3.1. Opis pojedinih obrazaca   |          |          |          |          |          |          |     7     |
-| 1.3.2. Dijagram obrazaca uporabe |          |          |          |          |          |          |      2    |
-| 1.3.3. Sekvencijski dijagrami    |          |          |          |          |          |          |      3    |
+| 1.3.2. Dijagram obrazaca uporabe |          |          |          |          |          |          |      3    |
+| 1.3.3. Sekvencijski dijagrami    |          |          |          |          |          |          |      4    |
 | 1.4. Arhitektura i dizajn sustava    |          |          |          |          |          |          |    2      |
-| 1.4.1. Dijagram razreda    |          |          |          |          |          |          |     3     |
-| 1.4.2. Dijagram stanja    |          |          |          |          |          |          |          |
-| 1.4.3. Dijagram aktivnosti    |          |          |          |          |          |          |          |
-| 1.5. Arhitektura komponenata|          |          |          |          |          |          |          |
-| 1.5.1. Dijagram komponenti|          |          |          |          |          |          |          |
-| 1.5.2.  Dijagram razmještaja  |          |          |          |          |          |          |          |
+| 1.4.1. Dijagram razreda    |          |          |          |          |          |          |     5     |
+| 1.4.2. Dijagram stanja    |          |          |          |          |          |          |    2      |
+| 1.4.3. Dijagram aktivnosti    |          |          |          |          |          |          |     3     |
+| 1.5. Arhitektura komponenata|          |          |          |          |          |          |      5    |
+| 1.5.1. Dijagram komponenti|          |          |          |          |          |          |     4     |
+| 1.5.2.  Dijagram razmještaja  |          |          |          |          |          |          |     3     |
 | 1.6. Ispitivanje|          |          |          |          |          |          |          |
 | 1.6.1. Ispitivanje komponenti|          |          |          |          |          |          |          |
 | 1.6.2. Ispitivanje sustava|          |          |          |          |          |          |          |
-| 1.7. Opis tehnologije|         0.5 |          |          |          |          |          |          |
+| 1.7. Opis tehnologije|         0.5 |          |          |          |          |          |      1.5    |
 | 1.8. Puštanje u pogon   |          |          |  20       |          |          |          |          |
 | 1.8.1. Upute za puštanje u pogon|          |    2      |          |          |          |          |          |
 | 1.9. Zaključak i budući rad|          |          |          |          |          |          |          |
