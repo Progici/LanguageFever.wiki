@@ -8,6 +8,8 @@
 |  0.6 | Dodan opis korištene arhitekture   |   Patrik Vranješ  |     10.11.2024       |
 |  0.7 | Dodan opis projektnog zadatka |   Lucija Bajza  |     08.11.2024       |
 |  0.8 | Dodani dijagrami razreda |   Patrik Vranješ  |     14.11.2024       |
+|  0.9 | Ažuriran predložak |   Patrik Vranješ  |     10.1.2025       |
+|  0.8 | Završeni dijagrami razreda |   Patrik Vranješ  |     23.1.2025       |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
