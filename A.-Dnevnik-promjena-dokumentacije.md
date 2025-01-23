@@ -12,6 +12,8 @@
 |  1.0 | Završeni dijagrami razreda |   Patrik Vranješ  |     23.1.2025       |
 |  1.1 | Dijagram stanja |   Patrik Vranješ  |     14.1.2025       |
 |  1.2 | Dijagram aktivnosti |   Patrik Vranješ  |     23.1.2025       |
+|  1.3 | Dijagram komponenti |   Patrik Vranješ  |     14.1.2025       |
+|  1.4 | Dijagram razmještaja |   Patrik Vranješ  |     16.1.2025       |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
