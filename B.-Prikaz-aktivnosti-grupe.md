@@ -102,7 +102,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja   |    /      |          |          |          |          |          |          |
 | 1. Upravljanje projektom    |     8    |          |          |     2    |     8    |          |          |
 | 1.1. Opis projektnog zadatka   |     1     |          |          |          |          |          |          |
-| 1.2. Funkcionalni zahtjevi   |          |          |          |          |          |          |     2     |
+| 1.2. Funkcionalni zahtjevi   |          |          |     1     |          |          |          |     2     |
 | 1.2.1. Opis ostalih zahtjeva    |          |          |          |          |          |          |    1      |
 | 1.3. Specifikacija zahtjeva sustava |         |          |          |          |          |          |          |
 | 1.3.1. Opis pojedinih obrazaca   |          |          |          |          |          |          |     7     |
@@ -120,17 +120,17 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 1.6.2. Ispitivanje sustava|          |          |          |          |          |          |          |
 | 1.7. Opis tehnologije|         0.5 |          |          |          |          |          |          |
 | 1.8. Puštanje u pogon   |          |          |  20       |          |          |          |          |
-| 1.8.1. Upute za puštanje u pogon|          |          |          |          |          |          |          |
+| 1.8.1. Upute za puštanje u pogon|          |    2      |          |          |          |          |          |
 | 1.9. Zaključak i budući rad|          |          |          |          |          |          |          |
 | 1.10. Popis literature   |          |          |          |          |          |          |          |
-| 2. Izrada baze podataka    |          |          |     10     |          |          |          |          |
+| 2. Izrada baze podataka    |          |          |     15     |          |          |          |          |
 | 2.1. Opis baze podataka    |          |          |   3     |          |          |          |          |
 | 2.2. Spajanje s bazom podataka    |          |         |     4    |          |          |          |          |
 | 3. Izrada headera  |       2   |          |          |      4    |          |          |          |
 | 3.1. Izrada početne stranice|         |    3       |          |        |          |          |          |
 | 3.2. Izrada komponente za profesore|         |         |          |     8     |     1     |          |          |
 | 3.2.1. Prikaz profila za profesora|      6   |         |          |    1    |   2       |          |          |
-| 3.3. Spajanje frontend i backend|     5   |         |          |    6    |      15    |    1      |          |
+| 3.3. Spajanje frontend i backend|     5   |         |     4     |    6    |      15    |    1      |          |
 | 3.4. Komponenta za uređivanje profila|     6  |         |          |      5    |    5      |          |          |
 | 3.5. Uređivanje logina|     2  |         |          |    1     |          |      1    |          |
 | 3.6. Izrada komponente za FAQs|        |      3    |          |          |          |          |          |
@@ -140,8 +140,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 3.8.2. Rezervacija lekcija|    1    |          |          |          |    1      |    1      |          |
 | 3.9. Filtriranje|        |          |          |     5    |          |          |          |
 | 3.10. Admin funkcionalnost|   1     |          |          |          |    4      |          |          |
-| 4. backend-izrada kontrolera |        |          |          |          |   8       |        2  |          |
-| 4.1. backend-izrada modela|        |          |          |          |    4      |      4    |          |
+| 4. backend-izrada kontrolera |        |          |     3     |          |   8       |        2  |          |
+| 4.1. backend-izrada modela|        |          |      6    |          |    4      |      4    |          |
 | 4.2. backend-izrada servisa|        |          |          |          |    8      |          |          |
 | 4.3. backend-izrada repozitorija|        |          |          |          |    2      |          |          |
 | 4.4. backend-izrada sigurnosne konfiguracije|        |          |          |    6      |     8    |      3    |          |
