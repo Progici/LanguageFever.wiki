@@ -115,9 +115,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 1.5. Arhitektura komponenata|          |          |          |          |          |          |      5    |
 | 1.5.1. Dijagram komponenti|          |          |          |          |          |          |     4     |
 | 1.5.2.  Dijagram razmještaja  |          |          |          |          |          |          |     3     |
-| 1.6. Ispitivanje|          |          |          |          |          |          |          |
-| 1.6.1. Ispitivanje komponenti|          |          |          |          |          |          |          |
-| 1.6.2. Ispitivanje sustava|          |          |          |          |          |          |          |
+| 1.6. Ispitivanje|          |          |          |          |          |      10    |          |
+| 1.6.1. Ispitivanje komponenti|          |          |          |          |         |     3     |          |
+| 1.6.2. Ispitivanje sustava|          |          |          |          |          |    6      |          |
 | 1.7. Opis tehnologije|         0.5 |          |          |          |          |          |      1.5    |
 | 1.8. Puštanje u pogon   |          |          |  20       |          |          |          |          |
 | 1.8.1. Upute za puštanje u pogon|          |    2      |          |          |          |          |          |
@@ -138,7 +138,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 3.8. Implementacija kalendara|     8   |          |          |          |     1     |          |          |
 | 3.8.1. Dodavanje i brisanje lekcija|   2     |          |          |      1    |     4     |          |          |
 | 3.8.2. Rezervacija lekcija|    1    |          |          |          |    1      |    1      |          |
-| 3.9. Filtriranje|        |          |          |     5    |          |          |          |
+| 3.9. Filtriranje|        |          |          |     5    |          |     6     |          |
 | 3.10. Admin funkcionalnost|   1     |          |          |          |    4      |          |          |
 | 4. backend-izrada kontrolera |        |          |     3     |          |   8       |        2  |          |
 | 4.1. backend-izrada modela|        |          |      6    |          |    4      |      4    |          |
