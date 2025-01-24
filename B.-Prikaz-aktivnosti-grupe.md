@@ -131,10 +131,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 3.2. Izrada komponente za profesore|         |         |          |     8     |     1     |          |          |
 | 3.2.1. Prikaz profila za profesora|      6   |         |          |    1    |   2       |          |          |
 | 3.3. Spajanje frontend i backend|     5   |         |     4     |    6    |      15    |    1      |          |
-| 3.4. Komponenta za uređivanje profila|     6  |         |          |      5    |    5      |          |          |
-| 3.5. Uređivanje logina|     2  |         |          |    1     |          |      1    |          |
+| 3.4. Komponenta za uređivanje profila|     6  |         |          |      7    |    5      |          |          |
+| 3.5. Uređivanje logina|     2  |         |          |    2     |          |      1    |          |
 | 3.6. Izrada komponente za FAQs|        |      3    |          |          |          |          |          |
-| 3.7. Responzivnost |      1  |      6    |          |    4     |          |          |          |
+| 3.7. Responzivnost |      1  |      6    |          |    5     |          |          |          |
 | 3.8. Implementacija kalendara|     8   |          |          |          |     1     |          |          |
 | 3.8.1. Dodavanje i brisanje lekcija|   2     |          |          |      1    |     4     |          |          |
 | 3.8.2. Rezervacija lekcija|    1    |          |          |          |    1      |    1      |          |
