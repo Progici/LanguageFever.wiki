@@ -153,5 +153,4 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 ![CommitDijagram2](https://github.com/user-attachments/assets/64e700a8-15a1-48b8-b04f-106a30761efc)
 
-
-
+*Slika 19: Prikaz commitova na master branch*
