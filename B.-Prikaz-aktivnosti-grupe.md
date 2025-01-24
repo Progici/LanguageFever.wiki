@@ -148,6 +148,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 5. Implementacija Chat-a|    0.5    |          |          |     2    |     2     |          |          |
 
 # Dijagram pregleda promjena 
+Napomena: radili smo na odvojenim granama te zbog spajanja grana nisu se povukli svi commitovi. Odvojene grane bile su: frontendmaster i workbranch2.
 
 ![CommitDijagram](https://github.com/user-attachments/assets/0f2ff68b-db5c-4a89-b02b-50a967cc5098)
 
