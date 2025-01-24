@@ -15,8 +15,9 @@
 |  1.3 | Dijagram komponenti |   Patrik Vranješ  |     14.1.2025       |
 |  1.4 | Dijagram razmještaja |   Patrik Vranješ  |     16.1.2025       |
 |  1.5 | Dodan konačan opis korištene tehnologije |   Patrik Vranješ  |     24.1.2025       |
-|  1.6 | Dodan konačan opis ispitivanja programskog rješenja |   Tomislav Kragujević |     24.1.2025       |
-|  1.7 | Ažuriran zaključak |   Lucija Bajza |     24.1.2025       |
+|  1.6 | Dodane upute za puštanje u pogon |   Josip Pavić |     24.1.2025       |
+|  1.7 | Dodan konačan opis ispitivanja programskog rješenja |   Tomislav Kragujević |     24.1.2025       |
+|  1.8 | Ažuriran zaključak |   Lucija Bajza |     24.1.2025       |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
