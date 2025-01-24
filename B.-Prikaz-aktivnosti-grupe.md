@@ -149,9 +149,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 # Dijagram pregleda promjena 
 
-_dio 2. revizije_
+![CommitDijagram](https://github.com/user-attachments/assets/0f2ff68b-db5c-4a89-b02b-50a967cc5098)
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![CommitDijagram2](https://github.com/user-attachments/assets/64e700a8-15a1-48b8-b04f-106a30761efc)
+
+
+
