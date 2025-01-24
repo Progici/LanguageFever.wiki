@@ -115,7 +115,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 1.5. Arhitektura komponenata|          |          |          |          |          |          |      5    |
 | 1.5.1. Dijagram komponenti|          |          |          |          |          |          |     4     |
 | 1.5.2.  Dijagram razmještaja  |          |          |          |          |          |          |     3     |
-| 1.6. Ispitivanje|          |          |          |          |          |      10    |          |
+| 1.6. Ispitivanje|          |          |          |          |          |      7   |          |
 | 1.6.1. Ispitivanje komponenti|          |          |          |          |         |     3     |          |
 | 1.6.2. Ispitivanje sustava|          |          |          |          |          |    6      |          |
 | 1.7. Opis tehnologije|         0.5 |          |          |          |          |          |      1.5    |
