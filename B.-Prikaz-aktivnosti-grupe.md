@@ -144,7 +144,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | 4.1. backend-izrada modela|        |          |      6    |          |    4      |      4    |          |
 | 4.2. backend-izrada servisa|        |          |          |          |    8      |          |          |
 | 4.3. backend-izrada repozitorija|        |          |          |          |    2      |          |          |
-| 4.4. backend-izrada sigurnosne konfiguracije|        |          |          |    6      |     8    |      3    |          |
+| 4.4. backend-izrada sigurnosne konfiguracije|        |          |     6     |         |     8    |      3    |          |
 | 5. Implementacija Chat-a|    0.5    |          |          |     2    |     2     |          |          |
 
 # Dijagram pregleda promjena 
